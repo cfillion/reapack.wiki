@@ -1,5 +1,5 @@
 **ReaPack** is a Package Manager for REAPER, the Digital Audio Workstation.
-It handles the installation of community-made scripts and extensions.
+It handles the installation of community-made scripts (and soon: extensions).
 
 ## Installation
 
