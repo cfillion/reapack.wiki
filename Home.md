@@ -1,9 +1,9 @@
-**ReaPack** is a package manager for REAPER, the Digital Audio Workstation.
-It handles the installation of community-made scripts (and soon: extensions).
+**ReaPack** is a package manager for [REAPER](http://www.reaper.fm), the Digital Audio Workstation.
+It handles the installation of community-made scripts shared on GitHub (and soon: extensions).
 
 ## Installation
 
-Download the corresponding file for your platform matching REAPER's architecture from [TODO: URL HERE] to the UserPlugins directory of REAPER's resource folder.
+Download the corresponding file for your platform matching REAPER's architecture from [TODO: URL HERE] to the UserPlugins directory of REAPER's resource folder. You can access this folder from REAPER by clicking on Options/Show REAPER resource path.
 
 - **OS X 32-bit:** reaper_reapack_i386.dylib
 - **OS X 64-bit:** reaper_reapack_x86_64.dylib
