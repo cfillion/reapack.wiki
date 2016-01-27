@@ -9,3 +9,5 @@ TODO
 ## Basic usage
 
 TODO
+
+![](http://i.imgur.com/aODLlF1.gif)
