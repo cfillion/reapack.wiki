@@ -16,12 +16,12 @@ REAPER v4.7 or later is required. **REAPER v5.12** or later is recommended for b
 Follow these steps to install ReaPack:
 
 1. In REAPER: *Options > Show REAPER resource path in explorer/finder*
-2. Put the downloaded file in the `UserPlugins` subdirectory (create it if it does not exists)
+2. Put the downloaded file in the **UserPlugins** subdirectory (create it if it does not exists)
 3. Restart REAPER
 
 ## Setting up
 
-Upon first launch you will be presented with the configuration dialog (also available from Extensions > ReaPack > Manage repositories). Start by enabling a few repositories to fill the package list shown in next section:
+Upon first launch you will be presented with the configuration dialog (also available from *Extensions > ReaPack > Manage repositories*). Start by enabling a few repositories to fill the package list shown in next section:
 
 ![Enabling repositories](http://i.imgur.com/J0oQBQE.gif)
 
@@ -29,9 +29,13 @@ Each repositoires give access to a different set of packages made by various use
 
 ## Finding packages
 
-### Individual packages
+ReaPack allows you both to select the specific packages you want or to install everything in bulk. It's up to you!
 
-### Entire repository
+Open the **package browser** from the *Extensions > ReaPack > Browse packages* menu entry:
+
+![Package Browser](https://i.imgur.com/wV7UgZD.png)
+
+### Installing an entire repository
 
 ## Updating
 
