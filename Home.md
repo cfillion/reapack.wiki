@@ -53,6 +53,8 @@ u | An update is available | U | Queued for uninstallation
 p | Package is pinned | P | Pin status modified
 o | Package is obsolete
 
+The version column shows both the currently installed version and the latest one in the repository between parenthesis.
+
 ### Package Actions
 
 Right click on a package or a selection of packages to get a menu of available actions:
