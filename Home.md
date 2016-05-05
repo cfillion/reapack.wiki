@@ -35,7 +35,9 @@ Open the **package browser** from the *Extensions > ReaPack > Browse packages* m
 
 [![Package Browser](https://i.imgur.com/wV7UgZD.png)](https://i.imgur.com/wV7UgZD.png)
 
-### Installing an entire repository
+Right click on a package or a selection of packages to get a menu of available actions:
+
+![Package Actions](https://i.imgur.com/yg8951S.png)  ![Selection Actions](https://i.imgur.com/ZJcGirF.png)
 
 ## Updating
 
