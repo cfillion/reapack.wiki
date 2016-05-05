@@ -115,7 +115,7 @@ Packages can be updated manually from the package browser, or automatically usin
 
 ## Repositories
 
-The package list shown in ReaPack is fed by various third-party repositories. Open the configuration dialog from *Extensions > ReaPack > Manage repositories*. Right click on any repository or a selection of repositories to get the following menu:
+ReaPack's package list is fed by various customisable third-party repositories. Open the configuration dialog from *Extensions > ReaPack > Manage repositories*. Right click on any repository or a selection of repositories to get the following menu:
 
 ![Repository Actions](https://i.imgur.com/RmZHMgO.png)
 
