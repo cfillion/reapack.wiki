@@ -64,6 +64,8 @@ The version column shows both the currently installed version and the latest one
 
 ![Filtering Options](https://i.imgur.com/t8QhvTE.png)
 
+Search in the list by typing words in the filter box. Put quotes around group of words to get exact matches: `"midi editor" note`.
+
 Display tabs:
 
 - **All:** Display every package matching the filter.
