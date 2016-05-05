@@ -38,7 +38,7 @@ Upon first launch you will be presented with the configuration dialog (also avai
 
 ![Enabling repositories](http://i.imgur.com/J0oQBQE.gif)
 
-Each repository give access to a different set of packages made by various users. More repositories can be inserted in the list by using the import button.
+Each repository give access to a different set of packages made by various users. More repositories can be inserted in the list using the [import](#import) feature.
 
 ## Finding packages
 
