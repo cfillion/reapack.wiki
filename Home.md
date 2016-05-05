@@ -128,7 +128,7 @@ ReaPack's package list is fed by various customisable third-party repositories. 
 
 ### About Dialog
 
-Right click on a repository in the **Repository manager** or any package in the **Package browser** and select the *About <name>* menu entry:
+Right click on a repository in the repository manager or any package in the package browser and select the *About <name>* menu entry:
 
 [![About ReaTeam ReaScripts Repository](https://i.imgur.com/BON4jHW.png)](https://i.imgur.com/BON4jHW.png)
 
