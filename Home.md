@@ -49,7 +49,7 @@ Right click on a package or a selection of packages to get a menu of available a
 
 ## Updating
 
-Packages can be manually updated from the package browser, or automatically using *Extensions > ReaPack > Synchronize Packages*.
+Packages can be updated manually from the package browser, or automatically using *Extensions > ReaPack > Synchronize Packages*.
 
 ![Update Changelog](https://i.imgur.com/vPS3X4I.png)
 
