@@ -11,6 +11,8 @@ Download the corresponding file for your platform matching REAPER's architecture
 - **Windows, REAPER  32-bit:** reaper_reapack32.dll
 - **Windows, REAPER  64-bit:** reaper_reapack64.dll
 
+*Minimum REAPER version: 4.7 – Recommended: 5.12+ (to enable automatic registration of scripts in the Action List)*
+
 Follow these steps to install ReaPack:
 
 1. In REAPER: *Options > Show REAPER resource path in explorer/finder*
