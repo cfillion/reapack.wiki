@@ -59,6 +59,17 @@ The version column shows both the currently installed version and the latest one
 
 ### Filtering
 
+![Filtering Options](https://i.imgur.com/t8QhvTE.png)
+
+Display tabs:
+
+- **All:** Display every package matching the filter.
+- **Queued:** Show the changes that will be applied when clicking on OK or Apply
+- **Installed:** Any installed packages regardless of other states
+- **Out of date:** If the repository has a newer version available for this package.
+- **Obsolete:** These packages are not available anymore in their repository.
+- **Uninstalled:** Packages you don't have yet.
+
 ### Actions
 
 Right click on a package or a selection of packages to get a menu of available actions:
