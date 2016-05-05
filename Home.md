@@ -54,7 +54,7 @@ Packages can be updated manually from the package browser, or automatically usin
 
 ![Update Changelog](https://i.imgur.com/vPS3X4I.png)
 
-## Repository Informations
+## Repository Information
 
 Right click on a repository in the **Repository manager** or any package in the **Package browser** and select the *About <name>* menu entry:
 
