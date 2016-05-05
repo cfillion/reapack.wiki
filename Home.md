@@ -68,9 +68,9 @@ Right click on a package or a selection of packages to get a menu of available a
 - **Versions menu:** Install a specific version. It is also the recommended way to get pre-releases.
 - **Uninstall:** Removes the package from your computer. Settings and other files created by the package itself are kept.
 - **Pin current version:** Enabling this option will prevent this package from being automatically updated by the **Synchronize packages* feature.
-- **Package Contents:** Shows a list of every files that are provided by this package.
-- **Package History:** Shows a list of every available version of this package with changelogs (if available).
-- **About &lt;repository&gt;:** Opens the repository's [about dialog](#repository-information).
+- **Package Contents:** Show a list of every files that are provided by this package.
+- **Package History:** Show the changelogs of every available version of this package.
+- **About &lt;repository&gt;:** Open the repository's [about dialog](#repository-information).
 
 #### Selection wide
 
