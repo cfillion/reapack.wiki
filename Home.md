@@ -29,6 +29,10 @@ Each repositoires give access to a different set of packages made by various use
 
 ## Finding packages
 
+### Selecting individual packages
+
+### Installing an entire repository
+
 ## Updating
 
 ## Advanced usage
