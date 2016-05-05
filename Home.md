@@ -21,7 +21,7 @@ Follow these steps to install ReaPack:
 
 ## Setting up
 
-Upon first launch, you will be presented with the configuration dialog (also available from Extensions > ReaPack > Manage repositories). Every row represent a "repository" , each giving access to a different set of packages. More repositories can be inserted in the list by using the *Import...* feature.
+Upon first launch, you will be presented with the configuration dialog (also available from Extensions > ReaPack > Manage repositories). Every row represent a "repository" , each giving access to a different set of packages. More repositories can be inserted in the list by using the import button.
 
 Enable a few repositories to fill the package list:
 
