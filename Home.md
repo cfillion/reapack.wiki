@@ -7,7 +7,8 @@ It handles the installation and update of ReaScripts, JS effects and native REAP
 2. [Setting up](#setting-up)
 3. [Finding packages](#finding-packages)
 4. [Updating](#updating)
-5. [Advanced](#advanced)
+5. [Repository Informations](#repository-informations)
+6. [Advanced](#advanced)
 
 ## Installation
 
@@ -52,5 +53,15 @@ Right click on a package or a selection of packages to get a menu of available a
 Packages can be updated manually from the package browser, or automatically using *Extensions > ReaPack > Synchronize Packages*.
 
 ![Update Changelog](https://i.imgur.com/vPS3X4I.png)
+
+## Repository Informations
+
+Right click on a repository in the **Repository manager** or any package in the **Package browser** and select the *About <name>* menu entry:
+
+[![About ReaTeam ReaScripts Repository](https://i.imgur.com/BON4jHW.png)](https://i.imgur.com/BON4jHW.png)
+
+This window gives you access to documentation written by the repository maintainer, the list of packages in this repository and the list of files currently installed on your computer through ReaPack.
+
+It also provides quick access to repository-related web pages and donation links. Use the *Install/Update* button at the bottom to install the full repository contents in bulk without having to select them manually in the package browser.
 
 ## Advanced
