@@ -136,6 +136,12 @@ It also provides quick access to repository-related web pages and donation links
 
 ### Importing
 
+Use *Extensions > ReaPack > Import a repository* or the Import button in the **Repository manager** to open the import window:
+
+![Importing a repository](https://i.imgur.com/nYQTGdq.png)
+
+The specific index URL to put in this dialog must be obtained from the owner of the repository you whish to import. The golden rule of computer security applies to ReaPack repositories as well: don't install packages from untrusted sources.
+
 ## Advanced
 
 The behavior of ReaPack can be tweaked with the following options (*Extensions > ReaPack > Manage repositories*):
