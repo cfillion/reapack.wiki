@@ -63,6 +63,8 @@ Right click on a package or a selection of packages to get a menu of available a
 
 #### Per-package
 
+Most of these are checkboxes that can be toggled:
+
 - **Install &lt;version&gt;, Update to &lt;version&gt;:** Install the latest version of the package
 - **Reinstall &lt;version&gt;:** Reinstall the currently installed version
 - **Versions menu:** Install a specific version. It is also the recommended way to get pre-releases.
