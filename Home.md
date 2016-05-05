@@ -80,7 +80,7 @@ Most of these are checkboxes that can be toggled:
 
 #### Selection-wide
 
-These actions are shown when more than one package is selected. They don't act as toggle and only have an effect if the action makes sense on a given package.
+These actions are shown when more than one package are selected. They don't act as toggle and only have an effect if the action makes sense on a given package.
 
 - **Install/Update selection**: No effect on up to date installed packages.
 - **Reinstall selection**: No effect on uninstalled packages.
