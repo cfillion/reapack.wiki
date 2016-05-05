@@ -43,6 +43,18 @@ Open the **package browser** from the *Extensions > ReaPack > Browse packages* m
 
 [![Package Browser](https://i.imgur.com/wV7UgZD.png)](https://i.imgur.com/wV7UgZD.png)
 
+The first row displays the package status:
+
+Row 1 | Meaning | Row 2+ | Meaning
+--- | --- | --- | ---
+*Empty* | Package is uninstalled | *Empty* | No queued actions
+i | Package is installed | I | Queued for installation
+u | An update is available | U | Queued for uninstallation
+p | Package is pinned | P | Pin status modified
+o | Package is obsolete
+
+### Package Actions
+
 Right click on a package or a selection of packages to get a menu of available actions:
 
 ![Package Actions](https://i.imgur.com/yg8951S.png)  ![Selection Actions](https://i.imgur.com/ZJcGirF.png)
