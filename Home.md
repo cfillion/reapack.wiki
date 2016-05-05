@@ -19,8 +19,10 @@ Follow these steps to install ReaPack:
 2. Put the downloaded file in the `UserPlugins` subdirectory (create it if it does not exists)
 3. Restart REAPER
 
-## Basic usage
+## Setting up
 
-TODO
+## Finding packages
 
-![](http://i.imgur.com/aODLlF1.gif)
+## Updating
+
+## Advanced usage
