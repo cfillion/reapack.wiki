@@ -148,5 +148,5 @@ The URL to put in this dialog should have been given to you by the owner of the 
 
 The behavior of ReaPack can be tweaked with the following options (*Extensions > ReaPack > Manage repositories*):
 
-- **Install new packages automatically**: With this setting enabled, the *Synchronize packages* will not only update your packages but will also install everything the remote repository has to offer. Packages manually uninstalled in the browser will be re-installed again.
-- **Enable pre-releases globally (bleeding edge)**: This mode will make ReaPack treat pre-releases as normal stable releases. This can be done on a per-package basis by explicitely installing a pre-releases from the **Package Browser**.
+- **Install new packages automatically**: With this setting enabled, *Synchronize packages* will not only update your packages but will also install everything the remote repository has to offer. Packages manually uninstalled in the browser will be re-installed again.
+- **Enable pre-releases globally (bleeding edge)**: This mode will make ReaPack treat pre-releases as normal stable releases. This can be done on a per-package basis by explicitely installing a pre-releases from the *Package Browser*.
