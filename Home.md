@@ -1,6 +1,14 @@
 **ReaPack** is a package manager for [REAPER](http://www.reaper.fm), the Digital Audio Workstation.  
 It handles the installation and update of ReaScripts, JS effects and native REAPER extensions.
 
+#### Summary
+
+1. [Installation](#installation)
+2. [Setting up](#setting-up)
+3. [Finding packages](#finding-packages)
+4. [Updating](#updating)
+5. [Advanced](#advanced)
+
 ## Installation
 
 The latest ReaPack binaries are available on [this page](https://github.com/cfillion/reapack/releases/latest).
