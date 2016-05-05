@@ -23,7 +23,7 @@ REAPER v4.7 or later is required. **REAPER v5.12** or later is recommended for b
 
 Follow these steps to install ReaPack:
 
-1. In REAPER: *Options > Show REAPER resource path in explorer/finder*
+1. From REAPER: *Options > Show REAPER resource path in explorer/finder*
 2. Put the downloaded file in the **UserPlugins** subdirectory (create it if it does not exists)
 3. Restart REAPER
 
