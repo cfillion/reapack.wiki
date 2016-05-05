@@ -109,7 +109,7 @@ These actions are shown when more than one package are selected. They don't act 
 
 ## Updating
 
-Installed packages (including ReaPack itself) can be updated manually from the package browser or automatically using *Extensions > ReaPack > Synchronize Packages*.
+Use *Extensions > ReaPack > Synchronize Packages* to update every installed packages (including ReaPack itself). Updates can also be selected on a per-package basis in the **Package Browser**.
 
 ![Update Changelog](https://i.imgur.com/vPS3X4I.png)
 
