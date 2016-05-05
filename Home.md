@@ -61,6 +61,19 @@ Right click on a package or a selection of packages to get a menu of available a
 
 ![Package Actions](https://i.imgur.com/yg8951S.png)  ![Selection Actions](https://i.imgur.com/ZJcGirF.png)
 
+#### Per-package
+
+- **Install &lt;version&gt;, Update to &lt;version&gt;:** Install the latest version of the package
+- **Reinstall &lt;version&gt;:** Reinstall the currently installed version
+- **Versions menu:** Install a specific version. It is also the recommended way to get pre-releases.
+- **Uninstall:** Removes the package from your computer. Settings and other files created by the package itself are kept.
+- **Pin current version:** Enabling this option will prevent this package from being automatically updated by the **Synchronize packages* feature.
+- **Package Contents:** Shows a list of every files that are provided by this package.
+- **Package History:** Shows a list of every available version of this package with changelogs (if available).
+- **About &lt;repository&gt;:** Opens the repository's [about dialog](#repository-information).
+
+#### Selection wide
+
 ## Updating
 
 Packages can be updated manually from the package browser, or automatically using *Extensions > ReaPack > Synchronize Packages*.
