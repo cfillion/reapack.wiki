@@ -34,7 +34,7 @@ Follow these steps to install ReaPack:
 
 ## Setting up
 
-Upon first launch you will be presented with the configuration dialog (also available from *Extensions > ReaPack > Manage repositories*). Start by enabling a few repositories to fill the package list shown in next section:
+Upon first launch you will be presented with the configuration dialog (also available from *Extensions > ReaPack > Manage repositories*). Start by enabling a few repositories to fill the package list:
 
 ![Enabling repositories](http://i.imgur.com/J0oQBQE.gif)
 
