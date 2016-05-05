@@ -11,6 +11,7 @@ Download the corresponding file for your platform matching REAPER's architecture
 - **Windows 32-bit:** reaper_reapack32.dll
 - **Windows 64-bit:** reaper_reapack64.dll
 
+
 1. In REAPER: *Options > Show REAPER resource path in explorer/finder*
 2. Put the downloaded file in the `UserPlugins` subdirectory (create it if it does not exists)
 3. Restart REAPER
