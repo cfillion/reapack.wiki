@@ -8,7 +8,6 @@ It handles the installation and update of ReaScripts, JS effects and native REAP
 3. [Finding packages](#finding-packages)
 4. [Updating](#updating)
 5. [Repository Information](#repository-information)
-6. [Advanced](#advanced)
 
 ## Installation
 
@@ -63,5 +62,3 @@ Right click on a repository in the **Repository manager** or any package in the 
 This window gives you access to documentation written by the repository maintainer, the list of packages in this repository and the list of files currently installed on your computer through ReaPack.
 
 It also provides quick access to repository-related web pages and donation links. Use the *Install/Update* button at the bottom to install the full repository contents in bulk without having to select each package manually in the browser.
-
-## Advanced
