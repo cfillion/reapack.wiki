@@ -33,7 +33,7 @@ ReaPack allows you both to select the specific packages you want or to install e
 
 Open the **package browser** from the *Extensions > ReaPack > Browse packages* menu entry:
 
-![Package Browser](https://i.imgur.com/wV7UgZD.png)
+[![Package Browser](https://i.imgur.com/wV7UgZD.png)](https://i.imgur.com/wV7UgZD.png)
 
 ### Installing an entire repository
 
