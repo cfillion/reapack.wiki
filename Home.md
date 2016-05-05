@@ -11,7 +11,7 @@ It handles the installation and update of ReaScripts, JS effects and native REAP
 4. [Updating](#updating)
 5. [Repositories](#repositories)
   1. [About Dialog](#about-dialog)
-  2. [Importing](#importing)
+  2. [Import](#import)
 6. [Advanced](#advanced)
 
 ## Installation
@@ -123,7 +123,7 @@ ReaPack's package list is fed by various customisable third-party repositories. 
 
 - **Enable/Disable:** Disabled repositories are kept installed but won't be updated nor listed in the browser. Installed ReaScripts from disabled repositories are removed from the Action List until the repository is reenabled.
 - **Refresh:** Update the package list and metadata concerning this repository.
-- **Uninstall:** Remove this repository entirely, including installed packages. See also [Importing](#importing).
+- **Uninstall:** Remove this repository entirely, including installed packages. See also [Import](#import).
 - **About &lt;repository&gt;:** Opens the repository's [about dialog](#about-dialog).
 
 ### About Dialog
@@ -136,7 +136,7 @@ This window gives you access to documentation written by the repository maintain
 
 It also provides quick access to repository-related web pages and donation links. Use the *Install/Update* button at the bottom to install the full repository contents in bulk without having to select each package manually in the browser.
 
-### Importing
+### Import
 
 Use *Extensions > ReaPack > Import a repository* or the Import button in the **Repository manager** to open the import window:
 
