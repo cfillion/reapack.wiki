@@ -6,10 +6,10 @@ It handles the installation and update of ReaScripts, JS effects and native REAP
 The latest ReaPack binaries are available on [this page](https://github.com/cfillion/reapack/releases/latest).
 Download the corresponding file for your platform matching REAPER's architecture:
 
-- **OS X 32-bit:** reaper_reapack32.dylib
-- **OS X 64-bit:** reaper_reapack64.dylib
-- **Windows 32-bit:** reaper_reapack32.dll
-- **Windows 64-bit:** reaper_reapack64.dll
+- **OS X, REAPER 32-bit:** reaper_reapack32.dylib
+- **OS X, REAPER  64-bit:** reaper_reapack64.dylib
+- **Windows, REAPER  32-bit:** reaper_reapack32.dll
+- **Windows, REAPER  64-bit:** reaper_reapack64.dll
 
 Follow these steps to install ReaPack:
 
