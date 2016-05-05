@@ -10,6 +10,7 @@ It handles the installation and update of ReaScripts, JS effects and native REAP
   2. [Actions](#actions)
 4. [Updating](#updating)
 5. [Repository Information](#repository-information)
+6. [Advanced](#advanced)
 
 ## Installation
 
@@ -119,3 +120,10 @@ Right click on a repository in the **Repository manager** or any package in the 
 This window gives you access to documentation written by the repository maintainer, the list of packages in this repository and the list of files currently installed on your computer through ReaPack.
 
 It also provides quick access to repository-related web pages and donation links. Use the *Install/Update* button at the bottom to install the full repository contents in bulk without having to select each package manually in the browser.
+
+## Advanced
+
+The behavior of ReaPack can be tweaked with the following options (*Extensions > ReaPack > Manage repositories*):
+
+- **Install new packages automatically**: With this setting enabled, the *Synchronize packages* will not only update your packages but will also install everything the remote repository has to offer. Packages manually uninstalled in the browser will be re-installed again.
+- **Enable pre-releases globally (bleeding edge)**: This mode will make ReaPack treat pre-releases as normal stable releases. This can be done on a per-package basis by explicitely installing a pre-releases from the **Package Browser**.
