@@ -9,7 +9,9 @@ It handles the installation and update of ReaScripts, JS effects and native REAP
   1. [Filtering](#filtering)
   2. [Actions](#actions)
 4. [Updating](#updating)
-5. [Repository Information](#repository-information)
+5. [Repositories](#repositories)
+  1. [About Dialog](#about-dialog)
+  2. [Importing](#importing)
 6. [Advanced](#advanced)
 
 ## Installation
@@ -94,7 +96,7 @@ Most of these are checkboxes that can be toggled:
 - **Pin current version:** Enabling this option will prevent this package from being automatically updated by the **Synchronize packages* feature.
 - **Package Contents:** Show a list of every files that are provided by this package.
 - **Package History:** Show the changelog of every available version of this package.
-- **About &lt;repository&gt;:** Open the repository's [about dialog](#repository-information).
+- **About &lt;repository&gt;:** Open the repository's [about dialog](#about-dialog).
 
 #### Selection-wide
 
@@ -111,7 +113,18 @@ Packages can be updated manually from the package browser, or automatically usin
 
 ![Update Changelog](https://i.imgur.com/vPS3X4I.png)
 
-## Repository Information
+## Repositories
+
+The package list shown in ReaPack is fed by various third-party repositories. Open the configuration dialog from *Extensions > ReaPack > Manage repositories*. Right click on any repository or a selection of repositories to get the following menu:
+
+![Repository Actions](https://i.imgur.com/RmZHMgO.png)
+
+- **Enable/Disable:** Disabled repositories are kept installed but won't be updated nor listed in the browser. Installed ReaScripts from disabled repositories are removed from the Action List until the repository is reenabled.
+- **Refresh:** Update the package list and metadata concerning this repository.
+- **Uninstall:** Remove this repository entirely, including installed packages.
+- **About &lt;repository&gt;:** Opens the [about dialog](#about-dialog)
+
+### About Dialog
 
 Right click on a repository in the **Repository manager** or any package in the **Package browser** and select the *About <name>* menu entry:
 
@@ -120,6 +133,8 @@ Right click on a repository in the **Repository manager** or any package in the 
 This window gives you access to documentation written by the repository maintainer, the list of packages in this repository and the list of files currently installed on your computer through ReaPack.
 
 It also provides quick access to repository-related web pages and donation links. Use the *Install/Update* button at the bottom to install the full repository contents in bulk without having to select each package manually in the browser.
+
+### Importing
 
 ## Advanced
 
