@@ -7,7 +7,7 @@ It handles the installation and update of ReaScripts, JS effects and native REAP
 2. [Setting up](#setting-up)
 3. [Finding packages](#finding-packages)
 4. [Updating](#updating)
-5. [Repository Informations](#repository-informations)
+5. [Repository Information](#repository-information)
 6. [Advanced](#advanced)
 
 ## Installation
