@@ -41,4 +41,4 @@ Right click on a package or a selection of packages to get a menu of available a
 
 ## Updating
 
-## Advanced usage
+## Advanced
