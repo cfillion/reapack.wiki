@@ -74,7 +74,14 @@ Most of these are checkboxes that can be toggled:
 - **Package History:** Show the changelog of every available version of this package.
 - **About &lt;repository&gt;:** Open the repository's [about dialog](#repository-information).
 
-#### Selection wide
+#### Selection-wide
+
+These actions are shown when more than one package is selected. They don't act as toggle and only have an effect if the action makes sense on a given package.
+
+- **Install/Update selection**: No effect on up to date installed packages.
+- **Reinstall selection**: No effect on uninstalled packages.
+- **Uninstall selection**
+- **Clear queued actions**: Cancel any unapplied changes to the selected packages.
 
 ## Updating
 
