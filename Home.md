@@ -41,4 +41,8 @@ Right click on a package or a selection of packages to get a menu of available a
 
 ## Updating
 
+Packages can be manually updated from the package browser, or automatically using *Extensions > ReaPack > Synchronize Packages*:
+
+[![Synchronizing Packages](http://i.imgur.com/LgmuZZL.gif)](http://i.imgur.com/LgmuZZL.gif)
+
 ## Advanced
