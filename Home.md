@@ -69,7 +69,7 @@ Right click on a package or a selection of packages to get a menu of available a
 - **Uninstall:** Removes the package from your computer. Settings and other files created by the package itself are kept.
 - **Pin current version:** Enabling this option will prevent this package from being automatically updated by the **Synchronize packages* feature.
 - **Package Contents:** Show a list of every files that are provided by this package.
-- **Package History:** Show the changelogs of every available version of this package.
+- **Package History:** Show the changelog of every available version of this package.
 - **About &lt;repository&gt;:** Open the repository's [about dialog](#repository-information).
 
 #### Selection wide
