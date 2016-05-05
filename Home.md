@@ -73,7 +73,7 @@ Display tabs:
 The big button at the top right shows how many packages are currently displayed and how many are available in every repository combined. Clicking on it gives more options:
 
 - Filtering packages by type (ReaPack will remember this setting the next time the browser is opened)
-- Refreshing the package list (**Refresh repositories**)
+- Updating the package list (**Refresh repositories**)
 - Quick access to the configuration dialog (**Manage repositories**)
 
 ### Actions
