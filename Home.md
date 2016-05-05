@@ -70,6 +70,12 @@ Display tabs:
 - **Obsolete:** These packages are not available anymore in their repository.
 - **Uninstalled:** Packages you don't have yet.
 
+The big button at the top right shows how many packages are currently displayed and how many are available in every repository combined. Clicking on it gives more options:
+
+- Filtering packages by type (ReaPack will remember this setting the next time the browser is opened)
+- Refreshing the package list (**Refresh repositories**)
+- Quick access to the configuration dialog (**Manage repositories**)
+
 ### Actions
 
 Right click on a package or a selection of packages to get a menu of available actions:
