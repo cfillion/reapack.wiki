@@ -44,7 +44,7 @@ Each repository give access to a different set of packages made by various users
 
 ReaPack allows you to both select the specific packages you want or also install everything in bulk (see [About Dialog](#about-dialog)). It's up to you!
 
-Open the **package browser** from the *Extensions > ReaPack > Browse packages* menu entry:
+Open the **Package Browser** from the *Extensions > ReaPack > Browse packages* menu entry:
 
 [![Package Browser](https://i.imgur.com/wV7UgZD.png)](https://i.imgur.com/wV7UgZD.png)
 
@@ -78,8 +78,8 @@ Display tabs:
 The big button at the top right shows how many packages are currently displayed and how many are available in total. Click on it to get more options:
 
 - Selecting the type of packages to show in the list (ReaPack will remember this setting the next time the browser is opened)
-- Updating the package list (**Refresh repositories**)
-- Quick access to the configuration dialog (**Manage repositories**)
+- Updating the package list (*Refresh repositories*)
+- Quick access to the configuration dialog (*Manage repositories*)
 
 ### Actions
 
@@ -138,7 +138,7 @@ It also provides quick access to repository-related web pages and donation links
 
 ### Import
 
-Use *Extensions > ReaPack > Import a repository* or the Import button in the **Repository manager** to open the import window:
+Use *Extensions > ReaPack > Import a repository* or the Import button in the repository manager to open the import window:
 
 ![Importing a repository](https://i.imgur.com/nYQTGdq.png)
 
