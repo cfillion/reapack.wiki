@@ -140,7 +140,7 @@ Use *Extensions > ReaPack > Import a repository* or the Import button in the **R
 
 ![Importing a repository](https://i.imgur.com/nYQTGdq.png)
 
-The specific index URL to put in this dialog must be obtained from the owner of the repository you whish to import. The golden rule of computer security applies to ReaPack repositories as well: don't install packages from untrusted sources.
+The URL to put in this dialog should have been given to you by the owner of the repository you whish to import. The golden rule of computer security applies to ReaPack repositories as well: don't install packages from untrusted sources.
 
 ## Advanced
 
