@@ -6,8 +6,8 @@ It handles the installation and update of ReaScripts, JS effects and native REAP
 1. [Installation](#installation)
 2. [Setting up](#setting-up)
 3. [Finding packages](#finding-packages)
-  1. [Filtering](#filtering)
-  2. [Actions](#actions)
+  1. [Actions](#actions)
+  2. [Filtering](#filtering)
 4. [Updating](#updating)
 5. [Repositories](#repositories)
   1. [About Dialog](#about-dialog)
@@ -60,27 +60,6 @@ o | Package is obsolete
 
 The version column shows both the currently installed version and the latest one in the repository between parenthesis. ReaScripts in the *MIDI Editor* category are installed in the corresponding section of REAPER's Action List. Other scripts are installed in the Main section.
 
-### Filtering
-
-![Filtering Options](https://i.imgur.com/t8QhvTE.png)
-
-Search in the list by typing words in the filter box. Put quotes around group of words to get exact matches (eg. `"midi editor" note`).
-
-Display tabs:
-
-- **All:** Display every package matching the filter.
-- **Queued:** Show the changes that will be applied when clicking on OK or Apply
-- **Installed:** Any installed packages regardless of other states
-- **Out of date:** If the repository has a newer version available for this package.
-- **Obsolete:** These packages are not available anymore in their repository.
-- **Uninstalled:** Packages you don't have yet.
-
-The big button at the top right shows how many packages are currently displayed and how many are available in total. Click on it to get more options:
-
-- Selecting the type of packages to show in the list (ReaPack will remember this setting the next time the browser is opened)
-- Updating the package list (*Refresh repositories*)
-- Quick access to the configuration dialog (*Manage repositories*)
-
 ### Actions
 
 Right click on a package or a selection of packages to get a menu of available actions:
@@ -108,6 +87,27 @@ These actions are shown when more than one package are selected. They don't act 
 - **Reinstall selection**: No effect on uninstalled packages.
 - **Uninstall selection**
 - **Clear queued actions**: Cancel any unapplied changes to the selected packages.
+
+### Filtering
+
+![Filtering Options](https://i.imgur.com/t8QhvTE.png)
+
+Search in the list by typing words in the filter box. Put quotes around group of words to get exact matches (eg. `"midi editor" note`).
+
+Display tabs:
+
+- **All:** Display every package matching the filter.
+- **Queued:** Show the changes that will be applied when clicking on OK or Apply
+- **Installed:** Any installed packages regardless of other states
+- **Out of date:** If the repository has a newer version available for this package.
+- **Obsolete:** These packages are not available anymore in their repository.
+- **Uninstalled:** Packages you don't have yet.
+
+The big button at the top right shows how many packages are currently displayed and how many are available in total. Click on it to get more options:
+
+- Selecting the type of packages to show in the list (ReaPack will remember this setting the next time the browser is opened)
+- Updating the package list (*Refresh repositories*)
+- Quick access to the configuration dialog (*Manage repositories*)
 
 ## Updating
 
