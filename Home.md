@@ -121,7 +121,7 @@ ReaPack's package list is fed by various customisable third-party repositories. 
 
 ![Repository Actions](https://i.imgur.com/RmZHMgO.png)
 
-- **Enable/Disable:** Disabled repositories are kept installed but won't be updated nor listed in the browser. Installed ReaScripts from disabled repositories are removed from the Action List until the repository is reenabled.
+- **Enable/Disable:** Disabled repositories are kept installed but won't be updated nor listed in the browser. Installed ReaScripts from disabled repositories are removed from the Action List until the repository is re-enabled.
 - **Refresh:** Update the package list and metadata concerning this repository.
 - **Uninstall:** Remove this repository entirely, including installed packages. See also [Import](#import).
 - **About &lt;repository&gt;:** Opens the repository's [about dialog](#about-dialog).
@@ -149,4 +149,4 @@ The URL to put in this dialog should have been given to you by the owner of the 
 The behavior of ReaPack can be tweaked with the following options (*Extensions > ReaPack > Manage repositories*):
 
 - **Install new packages automatically**: With this setting enabled, *Synchronize packages* will also install (or reinstall) every package available in the repositories.
-- **Enable pre-releases globally (bleeding edge)**: This mode will make ReaPack treat pre-releases as stable releases. This can be done on a per-package basis by explicitely installing a pre-releases from the *Package Browser*.
+- **Enable pre-releases globally (bleeding edge)**: This mode will make ReaPack treat pre-releases as stable releases. This can be done on a per-package basis by explicitly installing a pre-releases from the *Package Browser*.
