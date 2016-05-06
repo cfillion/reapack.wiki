@@ -42,7 +42,7 @@ Each repository give access to a different set of packages made by various users
 
 ## Finding packages
 
-ReaPack allows you to both select the specific packages you want or also install everything in bulk (see [About Dialog](#about-dialog)). It's up to you!
+ReaPack allows you to both select the specific packages you want or also, if you prefer, install everything in bulk (see [About Dialog](#about-dialog)).
 
 Open the **Package Browser** from the *Extensions > ReaPack > Browse packages* menu entry:
 
