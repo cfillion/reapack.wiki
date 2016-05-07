@@ -54,7 +54,7 @@ Row 1 | Meaning | Row 2+ | Meaning
 --- | --- | --- | ---
 *Empty* | Package is uninstalled | *Empty* | No queued actions
 i | Package is installed | I | Queued for installation
-u | An update is available | U | Queued for uninstallation
+u | An update is available | R | Queued for uninstallation
 p | Package is pinned | P | Pin status modified
 o | Package is obsolete
 
