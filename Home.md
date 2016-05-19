@@ -48,7 +48,7 @@ Open the **Package Browser** from the *Extensions > ReaPack > Browse packages* m
 
 [![Package Browser](https://i.imgur.com/wV7UgZD.png)](https://i.imgur.com/wV7UgZD.png)
 
-The first column displays the package status:
+The first column at the left displays the package status:
 
 Row 1 | Meaning | Row 2+ | Meaning
 --- | --- | --- | ---
