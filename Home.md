@@ -119,7 +119,7 @@ Use *Extensions > ReaPack > Synchronize Packages* to update all installed packag
 
 ReaPack's package list is fed by various customisable third-party repositories. Open the configuration dialog from *Extensions > ReaPack > Manage repositories* and right click on any repository or a selection of repositories to get the following menu:
 
-![Repository Actions](https://i.imgur.com/RmZHMgO.png)
+![Repository Actions](https://i.imgur.com/7x2DnE2.png)
 
 - **Enable/Disable:** Disabled repositories are kept installed but won't be updated nor listed in the browser. Installed ReaScripts from disabled repositories are removed from the Action List until the repository is re-enabled.
 - **Refresh:** Update the package list and metadata concerning this repository.
