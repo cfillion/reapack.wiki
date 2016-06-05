@@ -64,7 +64,7 @@ The version column shows both the currently installed version and the latest one
 
 Right click on a package or a selection of packages to get a menu of available actions:
 
-![Package Actions](https://i.imgur.com/dsypHoX.png)  ![Selection Actions](https://i.imgur.com/ZJcGirF.png)
+![Package Actions](https://i.imgur.com/DDYLhyS.png)  ![Selection Actions](https://i.imgur.com/ZJcGirF.png)
 
 #### Per-package
 
