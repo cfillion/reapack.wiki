@@ -64,7 +64,7 @@ The version column shows both the currently installed version and the latest one
 
 Right click on a package or a selection of packages to get a menu of available actions:
 
-![Package Actions](https://i.imgur.com/yg8951S.png)  ![Selection Actions](https://i.imgur.com/ZJcGirF.png)
+![Package Actions](https://i.imgur.com/dsypHoX.png)  ![Selection Actions](https://i.imgur.com/ZJcGirF.png)
 
 #### Per-package
 
@@ -73,8 +73,8 @@ Most of these are checkboxes that can be toggled:
 - **Install &lt;version&gt;, Update to &lt;version&gt;:** Install the latest version of the package
 - **Reinstall &lt;version&gt;:** Reinstall the currently installed version
 - **Versions menu:** Install a specific version. It is also the recommended way to get pre-releases.
-- **Uninstall:** Removes the package from your computer. Settings and other files created by the package itself are kept.
 - **Pin current version:** Enabling this option will prevent this package from being automatically updated by the **Synchronize packages* feature.
+- **Uninstall:** Removes the package from your computer. Settings and other files created by the package itself are kept.
 - **Package Contents:** Show a list of every files that are provided by this package.
 - **Package History:** Show the changelog of every available version of this package.
 - **About &lt;repository&gt;:** Open the repository's [about dialog](#about-dialog).
