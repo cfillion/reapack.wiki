@@ -123,6 +123,7 @@ ReaPack's package list is fed by various customisable third-party repositories. 
 
 - **Enable/Disable:** Disabled repositories are kept installed but won't be updated nor listed in the browser. Installed ReaScripts from disabled repositories are removed from the Action List until the repository is re-enabled.
 - **Refresh:** Update the package list and metadata concerning this repository.
+- **Copy URL:** Put the index URL in the clipboard
 - **Uninstall:** Remove this repository entirely, including installed packages. See also [Import](#import).
 - **About &lt;repository&gt;:** Opens the repository's [about dialog](#about-dialog).
 
