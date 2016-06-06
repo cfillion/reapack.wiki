@@ -46,7 +46,7 @@ ReaPack allows you to select the specific packages you want or, if you prefer, i
 
 Open the **Package Browser** from the *Extensions > ReaPack > Browse packages* menu entry:
 
-[![Package Browser](https://i.imgur.com/XAfyKr4.png)](https://i.imgur.com/XAfyKr4.png)
+[![Package Browser](https://i.imgur.com/d71BlL3.png)](https://i.imgur.com/d71BlL3.png)
 
 The first column at the left displays the package status:
 
