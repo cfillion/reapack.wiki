@@ -139,7 +139,7 @@ It also provides quick access to repository-related web pages and donation links
 
 ### Import
 
-Use *Extensions > ReaPack > Import a repository* or the Import button in the repository manager to open the import window:
+Use *Extensions > ReaPack > Import a repository* or the Import button in the repository manager to add a third-party repository to ReaPack:
 
 ![Importing a repository](https://i.imgur.com/nYQTGdq.png)
 
