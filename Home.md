@@ -32,7 +32,7 @@ Upon first launch you will be presented with the configuration dialog (also avai
 
 Each repository give access to a different set of packages made by various users. More repositories can be inserted in the list using the [import](#import) feature.
 
-> **Tip:** The ReaPack submenu may missing if the Extension menu has been customized. If that's the case for you, search for "reapack" in your Action List. All ReaPack features can be accessed from there. 
+> **Tip:** The ReaPack submenu may missing if the Extensions menu has been customized. Note that all ReaPack features can also be accessed from the Action List. 
 
 ## Finding packages
 
