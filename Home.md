@@ -32,6 +32,8 @@ Upon first launch you will be presented with the configuration dialog (also avai
 
 Each repository give access to a different set of packages made by various users. More repositories can be inserted in the list using the [import](#import) feature.
 
+> **Tip:** The ReaPack submenu may missing if the Extension menu has been customized. If that's the case for you, search for "reapack" in your Action List. All ReaPack features can be accessed from there. 
+
 ## Finding packages
 
 ReaPack allows you to select the specific packages you want or, if you prefer, install everything in bulk (see [About Dialog](#about-dialog)). This section covers how to install a custom set of packages.
