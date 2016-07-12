@@ -16,7 +16,7 @@ It handles the installation and update of ReaScripts, JS effects and native REAP
 
 ## Installation
 
-Download the corresponding file for your platform matching REAPER's architecture from [ReaPack's website](http://reapack.com). Older versions are available from [here](https://github.com/cfillion/reapack/releases).
+Download the corresponding file for your platform matching REAPER's architecture from [ReaPack's website](http://reapack.com). Old versions are available from [here](https://github.com/cfillion/reapack/releases).
 
 Follow these steps to install ReaPack:
 
