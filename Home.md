@@ -144,5 +144,5 @@ The URL to put in this dialog should have been given to you by the owner of the 
 The behavior of ReaPack can be tweaked with the following options (*Extensions > ReaPack > Manage repositories*):
 
 - **Install new packages automatically**: With this setting enabled, *Synchronize packages* will install every package available in the repositories (instead of installing only updates).
-- **Enable pre-releases globally (bleeding edge)**: This mode will make ReaPack treat pre-releases like stable releases. This can be done on a per-package basis by explicitly installing a pre-releases from the *Package Browser*.
+- **Enable pre-releases globally (bleeding edge)**: This mode enable automatic updates from a stable version to a pre-release. Note that you can always manually select and install a pre-release from the *Package Browser* without enabling this option.
 - **Restore default settings**: Reset options to the factory defaults and restore altered or removed default repositories.
