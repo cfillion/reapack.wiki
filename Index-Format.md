@@ -38,7 +38,7 @@ This is the root element of any ReaPack index file.
 Child elements:
 
 - [`category`](#category-element)
-- [`metadata`](#metadata-element)
+- [`metadata`](#metadata-element) (optional)
 
 ## `category` element
 
@@ -70,7 +70,7 @@ Represent a single ReaPack package, made of multiple versions each containing mu
 Child elements:
 
 - [`version`](#version-element)
-- [`metadata`](#metadata-element)
+- [`metadata`](#metadata-element) (optional)
 
 ## `version` element
 
@@ -82,7 +82,7 @@ Child elements:
 
 Child elements:
 
-- [`changelog`](#changelog-element)
+- [`changelog`](#changelog-element) (optional)
 - [`source`](#source-element)
 
 ## `changelog` element
@@ -106,8 +106,8 @@ Fills the about dialog of the repository or of a package.
 
 Child elements:
 
-- [`description`](#description-element)
-- [`link`](#link-element)
+- [`description`](#description-element) (optional)
+- [`link`](#link-element) (optional)
 
 ## `description` element
 
