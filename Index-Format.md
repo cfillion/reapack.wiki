@@ -1,0 +1,127 @@
+ReaPack uses XML files to understand the content of the repositories.
+
+```xml
+<index version="1" name="Hello World">
+  <category name="Example">
+    <reapack name="Hello World.lua" type="script" desc="Print Hello World">
+      <version name="1.0" author="cfillion" time="2016-06-15T15:29:41Z">
+         <source>http://example.com/hello_world.lua</source>
+         <source file="Hello World.jsfx" platform="windows" type="effect">http://example.com/hello_world.jsfx</source>
+         <changelog><![CDATA[+ Initial Release]]></changelog>
+      </version>
+      <metadata>
+        <link rel="website">http://example.com</link>
+        <link rel="donation" href="http://example.com">Label</link>
+        <link rel="screenshot">http://example.com</link>
+        <description><![CDATA[{\rtf1 {\fonttbl {\f0 Helvetica;}} \f0\fs60 Hello, World!}]]></description>
+      </metadata>
+    </reapack>
+  </category>
+  <metadata>
+    <link rel="website">http://example.com</link>
+    <link rel="donation" href="http://example.com">Label</link>
+    <link rel="screenshot">http://example.com</link>
+    <description><![CDATA[{\rtf1 {\fonttbl {\f0 Helvetica;}} \f0\fs60 Hello, World!}]]></description>
+  </metadata>
+</index>
+```
+
+## `index` element
+
+This is the root element of any ReaPack index file.
+
+| Argument  | Required | Description |
+| ---------- | --- | ------------- |
+| `version` | Yes | Must be 1 |
+| `name` | Yes | Display name of the repository |
+
+Child elements:
+
+- [`category`](#category-element)
+- [`metadata`](#metadata-element)
+
+## `category` element
+
+Used both for organization in the package list and for specifying subdirectories of script and effect packages.  
+The target directory can also be changed using the `file` attribute of the [`source` element](#source-element]).
+
+| Argument  | Required | Description |
+| ---------- | --- | ------------- |
+| `name` | Yes | Path divided with slashes |
+
+Child elements:
+
+- [`reapack`](#reapack-element)
+
+## `reapack` element
+
+Represent a single ReaPack package, made of multiple versions each containing multiple files. ReaPack silently discard packages meeting any of these conditions:
+
+- The package type is invalid/unsupported
+- The package contains no version
+- None of the version have files compatible with the current platform
+
+| Argument  | Required | Description |
+| ---------- | --- | ------------- |
+| `name` | Yes | Base filename of the package |
+| `type` | Yes | Possible values are `script`, `effect`, `extension`, `data` and `theme` |
+| `desc` | No | (Added in v1.1) Display name of the package (the value of `name` is used if omitted) |
+
+Child elements:
+
+- [`version`](#version-element)
+- [`metadata`](#metadata-element)
+
+## `version` element
+
+| Argument  | Required | Description |
+| ---------- | --- | ------------- |
+| `name` | Yes | Syntax is described in [Version Names](#version-names) |
+| `author` | No | Who did this version |
+| `time` | No | Release datetime in ISO 8601 format (UTC timezone) |
+
+Child elements:
+
+- [`changelog`](#changelog-element)
+- [`source`](#source-element)
+
+## `changelog` element
+
+Sets the plain text changelog of the [`version`](#version-element) containing this element.
+
+## `source` element
+
+This element represent a single file in a version. The contents of this node must be the download URL.
+
+| Argument  | Required | Description |
+| ---------- | --- | ------------- |
+| `file` | No | File name/path (relative from the category name). Defaults to the package name. |
+| `platform` | No | Possible values are `all` (default), `windows`, `win32`, `win64`, `darwin`, `darwin32` and `darwin64` |
+| `type` | No | Overrides the [package type](#reapack-element) |
+| `main` | No | Set to `true` to register this file in the action list. Only effective on scripts. Default is `false` |
+
+## `metadata` element
+
+Fills the about dialog of the repository or of a package.
+
+Child elements:
+
+- [`description`](#description-element)
+- [`link`](#link-element)
+
+## `description` element
+
+Description of the repository or package in RTF format.
+
+## `link` element
+
+If the `href` argument is present, the content of the element becomes the display name of the link.
+
+| Argument  | Required | Description |
+| ---------- | --- | ------------- |
+| `rel` | No | Possible values: `website`, `donation` and `screenshot` (added in v1.1). Default/fallback is `website` |
+| `href` | No | Must be http:// or https://. If omitted, the content of the element becomes the URL. |
+
+## Version Names
+
+ReaPack treats versions names as a series of numbers and words segments. A valid version must start with a digit. Number segments must fit in an unsigned 16-bit integer (between 0 and 65535). See also [this note](http://forum.cockos.com/showpost.php?p=1707548&postcount=484) about the version handling of ReaPack.
