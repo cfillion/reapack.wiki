@@ -1,6 +1,7 @@
 ReaPack uses XML files to understand the contents of a repository.
 
 ```xml
+<?xml version="1.0" encoding="utf-8"?>
 <index version="1" name="Hello World">
   <category name="Example">
     <reapack name="Hello World.lua" type="script" desc="Print Hello World">
