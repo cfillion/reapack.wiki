@@ -58,7 +58,7 @@ Represent a single ReaPack package, made of multiple versions each containing mu
 
 - The package type is invalid/unsupported
 - The package contains no version
-- None of the version have files compatible with the current platform
+- None of the version have files (`source` elements) compatible with the current platform
 
 | Argument  | Required | Description |
 | ---------- | --- | ------------- |
