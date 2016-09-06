@@ -1,4 +1,4 @@
-ReaPack uses XML files to understand the content of the repositories.
+ReaPack uses XML files to understand the content of a repository.
 
 ```xml
 <index version="1" name="Hello World">
