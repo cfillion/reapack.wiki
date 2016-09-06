@@ -5,7 +5,7 @@ ReaPack uses XML files to understand the contents of a repository.
 <index version="1" name="Hello World">
   <category name="Example">
     <reapack name="Hello World.lua" type="script" desc="Print Hello World">
-      <version name="1.0" author="cfillion" time="2016-06-15T15:29:41Z">
+      <version name="1.0" author="cfillion" time="2016-06-10T21:17:24Z">
          <source>http://example.com/hello_world.lua</source>
          <source file="Hello World.jsfx" platform="windows" type="effect">http://example.com/hello_world.jsfx</source>
          <changelog><![CDATA[+ Initial Release]]></changelog>
