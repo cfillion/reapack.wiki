@@ -51,7 +51,7 @@ the `file` attribute of the [`source` element](#source-element]).
 | -------- | -------- | ------------------------- |
 | `name`   | Yes      | Path divided with slashes |
 
-Child elements:
+Child element:
 
 - [`reapack`](#reapack-element)
 
