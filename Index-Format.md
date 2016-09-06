@@ -58,7 +58,7 @@ Child elements:
 ## `reapack` element
 
 Represent a single ReaPack package, made of multiple versions each containing
-multiple files. ReaPack silently discard packages meeting any of these conditions:
+multiple files. Packages meeting any of these conditions are silently discarded:
 
 - The package type is invalid/unsupported
 - The package contains no version
