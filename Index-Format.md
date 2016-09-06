@@ -95,7 +95,7 @@ Sets the plain text changelog of the [`version`](#version-element) containing th
 ## `source` element
 
 This element represent a single file in a version.
-The contents of this node must be the download URL.
+The content of this node must be the download URL.
 
 | Argument   | Required | Description                                                                                           |
 | ---------- | -------- | ----------------------------------------------------------------------------------------------------- |
