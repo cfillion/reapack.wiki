@@ -1,4 +1,4 @@
-A ReaPack repository consists of a single XML files describing its contents.
+A ReaPack repository consists of a single XML file describing its contents.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
