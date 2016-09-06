@@ -73,7 +73,7 @@ multiple files. Packages meeting any of these conditions are silently discarded:
 Child elements:
 
 - [`version`](#version-element)
-- [`metadata`](#metadata-element) (optional)
+- [`metadata`](#metadata-element) (added in v1.1, optional)
 
 ## `version` element
 
