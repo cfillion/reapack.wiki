@@ -31,10 +31,10 @@ ReaPack uses XML files to understand the contents of a repository.
 
 This is the root element of any ReaPack index file.
 
-| Argument  | Required | Description |
-| ---------- | --- | ------------- |
-| `version` | Yes | Must be 1 |
-| `name` | Yes | Display name of the repository |
+| Argument  | Required | Description                    |
+| --------- | -------- | ------------------------------ |
+| `version` | Yes      | Must be 1                      |
+| `name`    | Yes      | Display name of the repository |
 
 Child elements:
 
@@ -43,11 +43,13 @@ Child elements:
 
 ## `category` element
 
-Used both for organization in the package list and for specifying subdirectories of script and effect packages. The target directory can also be changed using the `file` attribute of the [`source` element](#source-element]).
+Used both for organization in the package list and for specifying subdirectories
+of script and effect packages. The target directory can also be changed using
+the `file` attribute of the [`source` element](#source-element]).
 
-| Argument  | Required | Description |
-| ---------- | --- | ------------- |
-| `name` | Yes | Path divided with slashes |
+| Argument | Required | Description               |
+| -------- | -------- | ------------------------- |
+| `name`   | Yes      | Path divided with slashes |
 
 Child elements:
 
@@ -55,17 +57,18 @@ Child elements:
 
 ## `reapack` element
 
-Represent a single ReaPack package, made of multiple versions each containing multiple files. ReaPack silently discard packages meeting any of these conditions:
+Represent a single ReaPack package, made of multiple versions each containing
+multiple files. ReaPack silently discard packages meeting any of these conditions:
 
 - The package type is invalid/unsupported
 - The package contains no version
 - None of the version have files (`source` elements) compatible with the current platform
 
-| Argument  | Required | Description |
-| ---------- | --- | ------------- |
-| `name` | Yes | Base filename of the package |
-| `type` | Yes | Possible values are `script`, `effect`, `extension`, `data` and `theme` |
-| `desc` | No | (Added in v1.1) Display name of the package (the value of `name` is used if omitted) |
+| Argument | Required | Description                                                                          |
+| -------- | -------- | ------------------------------------------------------------------------------------ |
+| `name`   | Yes      | Base filename of the package                                                         |
+| `type`   | Yes      | Possible values are `script`, `effect`, `extension`, `data` and `theme`              |
+| `desc`   | No       | (Added in v1.1) Display name of the package (the value of `name` is used if omitted) |
 
 Child elements:
 
@@ -74,11 +77,11 @@ Child elements:
 
 ## `version` element
 
-| Argument  | Required | Description |
-| ---------- | --- | ------------- |
-| `name` | Yes | Syntax is described in [Version Names](#version-names) |
-| `author` | No | Who did this version |
-| `time` | No | Release datetime in ISO 8601 format (UTC timezone) |
+| Argument | Required | Description                                            |
+| -------- | -------- | ------------------------------------------------------ |
+| `name`   | Yes      | Syntax is described in [Version Names](#version-names) |
+| `author` | No       | Who did this version                                   |
+| `time`   | No       | Release datetime in ISO 8601 format (UTC timezone)     |
 
 Child elements:
 
@@ -91,14 +94,15 @@ Sets the plain text changelog of the [`version`](#version-element) containing th
 
 ## `source` element
 
-This element represent a single file in a version. The contents of this node must be the download URL.
+This element represent a single file in a version.
+The contents of this node must be the download URL.
 
-| Argument  | Required | Description |
-| ---------- | --- | ------------- |
-| `file` | No | File name/path (relative from the category name). Defaults to the package name. |
-| `platform` | No | Possible values are `all` (default), `windows`, `win32`, `win64`, `darwin`, `darwin32` and `darwin64` |
-| `type` | No | Overrides the [package type](#reapack-element) |
-| `main` | No | Set to `true` to register this file in the action list. Only effective on scripts. Default is `false` |
+| Argument   | Required | Description                                                                                           |
+| ---------- | -------- | ----------------------------------------------------------------------------------------------------- |
+| `file`     | No       | File name/path (relative from the category name). Defaults to the package name.                       |
+| `platform` | No       | Possible values are `all` (default), `windows`, `win32`, `win64`, `darwin`, `darwin32` and `darwin64` |
+| `type`     | No       | Overrides the [package type](#reapack-element)                                                        |
+| `main`     | No       | Set to `true` to register this file in the action list. Only effective on scripts. Default is `false` |
 
 ## `metadata` element
 
@@ -117,11 +121,15 @@ Description of the repository or package in RTF format.
 
 If the `href` argument is present, the content of the element becomes the display name of the link.
 
-| Argument  | Required | Description |
-| ---------- | --- | ------------- |
-| `rel` | No | Possible values: `website`, `donation` and `screenshot` (added in v1.1). Default/fallback is `website` |
-| `href` | No | Must be http:// or https://. If omitted, the content of the element becomes the URL. |
+| Argument | Required | Description                                                                                            |
+| -------- | -------- | ------------------------------------------------------------------------------------------------------ |
+| `rel`    | No       | Possible values: `website`, `donation` and `screenshot` (added in v1.1). Default/fallback is `website` |
+| `href`   | No       | Must be http:// or https://. If omitted, the content of the element becomes the URL.                   |
 
 ## Version Names
 
-ReaPack treats versions names as a series of numbers and words segments separated with any other characters (such as dots). A valid version must start with a digit. Individual number segments must fit in an unsigned 16-bit integer (between 0 and 65535). See also [this note](http://forum.cockos.com/showpost.php?p=1707548&postcount=484) about the version handling of ReaPack.
+ReaPack treats versions names as a series of numbers and words segments separated
+with any other characters (such as dots). A valid version must start with a digit.
+Individual number segments must fit in an unsigned 16-bit integer (between 0 and 65535).
+See also [this note](http://forum.cockos.com/showpost.php?p=1707548&postcount=484)
+about the version handling of ReaPack.
