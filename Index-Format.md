@@ -62,7 +62,7 @@ multiple files. ReaPack silently discard packages meeting any of these condition
 
 - The package type is invalid/unsupported
 - The package contains no version
-- None of the version have files (`source` elements) compatible with the current platform
+- None of the versions have files (`source` elements) compatible with the current platform
 
 | Argument | Required | Description                                                                          |
 | -------- | -------- | ------------------------------------------------------------------------------------ |
