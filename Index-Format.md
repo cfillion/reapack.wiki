@@ -124,7 +124,7 @@ If the `href` argument is present, the content of the element becomes the displa
 | Argument | Required | Description                                                                                            |
 | -------- | -------- | ------------------------------------------------------------------------------------------------------ |
 | `rel`    | No       | Possible values: `website`, `donation` and `screenshot` (added in v1.1). Default/fallback is `website` |
-| `href`   | No       | Must be http:// or https://. If omitted, the content of the element becomes the URL.                   |
+| `href`   | No       | Must start with http:// or https://. If omitted, the content of the element becomes the URL.           |
 
 ## Version Names
 
