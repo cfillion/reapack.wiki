@@ -52,7 +52,7 @@ u | An update is available | R | Queued for uninstallation
 p | Package is pinned | P | Pin status modified
 o | Package is obsolete
 
-The version column shows both the currently installed version and the latest one in the repository between parenthesis. ReaScripts in the *MIDI Editor* category are installed in the corresponding section of REAPER's Action List. Other scripts are installed in the Main section.
+The version column shows both the currently installed version and the latest one in the repository between parenthesis.
 
 ### Actions
 
