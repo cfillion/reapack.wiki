@@ -6,7 +6,7 @@ A ReaPack repository consists of a single XML file describing its contents.
   <category name="Example">
     <reapack name="Hello World.lua" type="script" desc="Print Hello World">
       <version name="1.0" author="cfillion" time="2016-06-10T21:17:24Z">
-         <source main="true">http://example.com/dl/hello_world.lua</source>
+         <source main="midi_editor">http://example.com/dl/hello_world.lua</source>
          <source file="Hello World.jsfx" platform="windows" type="effect">http://example.com/dl/hello_world.jsfx</source>
          <changelog><![CDATA[+ Initial Release]]></changelog>
       </version>
@@ -102,7 +102,7 @@ The content of this node must be the download URL.
 | `file`     | No       | File name/path (relative from the category name). Defaults to the package name.                       |
 | `platform` | No       | Possible values are `all` (default), `windows`, `win32`, `win64`, `darwin`, `darwin32` and `darwin64` |
 | `type`     | No       | Overrides the [package type](#reapack-element)                                                        |
-| `main`     | No       | Set to `true` to register this file in the action list. Only effective on scripts. Default is `false` |
+| `main`     | No       | List of Action List sections separated by spaces. Only effective on scripts. Possible values are `main` and `midi_editor`. (For compatibility with v1.0, a special value `true` is also supported. This uses the category name to determine the section.) |
 
 ## `metadata` element
 
