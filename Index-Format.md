@@ -31,10 +31,10 @@ A ReaPack repository consists of a single XML file describing its contents.
 
 This is the root element of any ReaPack index file.
 
-| Argument  | Required | Description                                                    |
-| --------- | -------- | -------------------------------------------------------------- |
-| `version` | Yes      | Must be 1                                                      |
-| `name`    | Yes      | Display name of the repository (4-24 filename-safe characters) |
+| Argument  | Required | Description |
+| --------- | -------- | ----------- |
+| `version` | Yes      | Must be 1   |
+| `name`    | Yes      | Display name of the repository (4-24 [filename-friendly](https://en.wikipedia.org/wiki/Filename#Reserved%5Fcharacters%5Fand%5Fwords) characters) |
 
 Child elements:
 
