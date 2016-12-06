@@ -104,7 +104,7 @@ The content of this node must be the download URL.
 
 | Argument   | Required | Description                                                                                           |
 | ---------- | -------- | ----------------------------------------------------------------------------------------------------- |
-| `file`     | No       | File name/path (relative from the category name). Defaults to the package name.                       |
+| `file`     | No       | File name/path (relative to the category name). Defaults to the package name.                       |
 | `platform` | No       | Possible values are `all` (default), `windows`, `win32`, `win64`, `darwin`, `darwin32` and `darwin64` |
 | `type`     | No       | Overrides the [package type](#reapack-element)                                                        |
 | `main`     | No       | List of Action List sections separated by spaces. Only effective on scripts. Possible values are `main` and `midi_editor`. (For compatibility with v1.0, a special value `true` is also supported. This uses the category name to determine the section.) |
