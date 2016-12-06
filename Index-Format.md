@@ -6,9 +6,14 @@ A ReaPack repository consists of a single XML file describing its contents.
   <category name="Example">
     <reapack name="Hello World.lua" type="script" desc="Print Hello World">
       <version name="1.0" author="cfillion" time="2016-06-10T21:17:24Z">
-         <source main="midi_editor">http://example.com/dl/Hello%20World.lua</source>
-         <source file="Hello World.jsfx" platform="windows" type="effect">http://example.com/dl/Hello%20World.jsfx</source>
+         <source main="midi_editor">http://example.com/dl/1.0/Hello%20World.lua</source>
+         <source file="Hello World.jsfx" platform="windows" type="effect">http://example.com/dl/1.0/Hello%20World.jsfx</source>
          <changelog><![CDATA[+ Initial Release]]></changelog>
+      </version>
+      <version name="1.0.1" author="cfillion" time="2016-12-25T00:00:00Z">
+         <source main="midi_editor">http://example.com/dl/1.0.1/Hello%20World.lua</source>
+         <source file="Hello World.jsfx" platform="windows" type="effect">http://example.com/dl/1.0.1/Hello%20World.jsfx</source>
+         <changelog><![CDATA[+ Fixed a small UI glitch when the window is resized]]></changelog>
       </version>
       <metadata>
         <link rel="website">http://example.com</link>
