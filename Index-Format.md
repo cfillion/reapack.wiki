@@ -102,7 +102,7 @@ Sets the plain text changelog of the [`version`](#version-element) containing th
 
 This element represent a single file in a version.
 The content of this node must be the download URL.
-Use a version-specific URL and keep previous version available when possible (remove them from the index otherwise).
+Use a version-specific URL and keep previous version available when possible.
 
 | Argument   | Required | Description                                                                                           |
 | ---------- | -------- | ----------------------------------------------------------------------------------------------------- |
