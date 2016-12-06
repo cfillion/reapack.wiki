@@ -17,8 +17,9 @@ A ReaPack repository consists of a single XML file describing its contents:
       </version>
       <metadata>
         <link rel="website">http://example.com</link>
-        <link rel="donation" href="http://example.com">Label</link>
-        <link rel="screenshot">http://example.com</link>
+        <link rel="donation" href="http://example.com">Optional Label</link>
+        <link rel="screenshot" href="http://example.com/a.png">First Feature</link>
+        <link rel="screenshot" href="http://example.com/b.png">Second Feature</link>
         <description><![CDATA[{\rtf1 {\fonttbl {\f0 Helvetica;}} \f0\fs60 Documentation for this package!}]]></description>
       </metadata>
     </reapack>
