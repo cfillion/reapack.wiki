@@ -50,7 +50,7 @@ Child elements:
 
 Used both for organization in the package list and for specifying subdirectories
 of script and effect packages. The target directory can also be changed using
-the `file` attribute of the [`source` element](#source-element]).
+the `file` attribute of the [`source` element](#source-element).
 
 | Argument | Required | Description               |
 | -------- | -------- | ------------------------- |
