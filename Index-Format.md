@@ -2,7 +2,7 @@ A ReaPack repository consists of a single XML file describing its contents:
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<index version="1" name="Hello World">
+<index version="1" name="My Repository">
   <category name="Example">
     <reapack name="Hello World.lua" type="script" desc="Print Hello World">
       <version name="1.0" author="cfillion" time="2016-06-10T21:17:24Z">
