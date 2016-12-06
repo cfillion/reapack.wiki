@@ -122,7 +122,7 @@ Child elements:
 
 ## `description` element
 
-Description of the repository or package in RTF format.
+Description (documentation) of the repository or package in RTF format.
 
 ## `link` element
 
