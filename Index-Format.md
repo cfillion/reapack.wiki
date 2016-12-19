@@ -74,7 +74,7 @@ or more files. Packages meeting any of these conditions are silently discarded:
 | Argument | Required | Description                                                                          |
 | -------- | -------- | ------------------------------------------------------------------------------------ |
 | `name`   | Yes      | Base filename of the package                                                         |
-| `type`   | Yes      | Possible values are `script`, `effect`, `extension`, `data`, `theme`, `langpack` and `webextension` |
+| `type`   | Yes      | Possible values are `script`, `effect`, `extension`, `data`, `theme`, `langpack` and `webinterface` |
 | `desc`   | No       | (Added in v1.1) Display name of the package (the value of `name` is used if omitted) |
 
 Child elements:
