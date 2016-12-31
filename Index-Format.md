@@ -136,8 +136,8 @@ If the `href` argument is present, the content of the element becomes the displa
 
 ## Version Names
 
-ReaPack treats versions names as segments of numbers and letters optionally separated
+ReaPack treats versions names as segments of whole numbers and letters optionally separated
 by one or more non-alphanumeric character (such as dots). A valid version must start with a digit.
 Individual number segments must fit in an unsigned 16-bit integer (0 to 65535).
 See also [this note](http://forum.cockos.com/showpost.php?p=1707548&postcount=484)
-about the handling of version names in ReaPack.
+about the handling of version names in ReaPack and decimal versioning schemes.
