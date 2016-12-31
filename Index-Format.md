@@ -38,10 +38,10 @@ See also [reapack-index](https://github.com/cfillion/reapack-index/wiki), a tool
 
 This is the root element of any ReaPack index file.
 
-| Argument  | Required | Description |
-| --------- | -------- | ----------- |
-| `version` | Yes      | Must be "1" |
-| `name`    | Yes      | Display name of the repository (4-24 [filename-friendly](https://en.wikipedia.org/wiki/Filename#Reserved%5Fcharacters%5Fand%5Fwords) characters) |
+| Attribute  | Required | Description |
+| ---------- | -------- | ----------- |
+| `version`  | Yes      | Must be "1" |
+| `name`     | Yes      | Display name of the repository (4-24 [filename-friendly](https://en.wikipedia.org/wiki/Filename#Reserved%5Fcharacters%5Fand%5Fwords) characters) |
 
 Child elements:
 
@@ -54,9 +54,9 @@ Used both for organization in the package list and for specifying subdirectories
 of script and effect packages. The target directory can also be changed using
 the `file` attribute of the [`source` element](#source-element).
 
-| Argument | Required | Description               |
-| -------- | -------- | ------------------------- |
-| `name`   | Yes      | Path divided with slashes |
+| Attribute | Required | Description               |
+| --------- | -------- | ------------------------- |
+| `name`    | Yes      | Path divided with slashes |
 
 Child element:
 
@@ -71,11 +71,11 @@ or more files. Packages meeting any of these conditions are silently discarded:
 - The package contains no version
 - None of the versions have files (`source` elements) compatible with the current platform
 
-| Argument | Required | Description                                                                          |
-| -------- | -------- | ------------------------------------------------------------------------------------ |
-| `name`   | Yes      | Base filename of the package                                                         |
-| `type`   | Yes      | Possible values are `script`, `effect`, `extension`, `data`, `theme`, `langpack` and `webinterface` |
-| `desc`   | No       | (Added in v1.1) Display name of the package (the value of `name` is used if omitted) |
+| Attribute | Required | Description                                                                                         |
+| --------- | -------- | --------------------------------------------------------------------------------------------------- |
+| `name`    | Yes      | Base filename of the package                                                                        |
+| `type`    | Yes      | Possible values are `script`, `effect`, `extension`, `data`, `theme`, `langpack` and `webinterface` |
+| `desc`    | No       | (Added in v1.1) Display name of the package (the value of `name` is used if omitted)                |
 
 Child elements:
 
@@ -84,11 +84,11 @@ Child elements:
 
 ## `version` element
 
-| Argument | Required | Description                                            |
-| -------- | -------- | ------------------------------------------------------ |
-| `name`   | Yes      | Syntax is described in [Version Names](#version-names) |
-| `author` | No       | Who did this version                                   |
-| `time`   | No       | Release datetime in ISO 8601 format (UTC timezone)     |
+| Attribute | Required | Description                                            |
+| --------- | -------- | ------------------------------------------------------ |
+| `name`    | Yes      | Syntax is described in [Version Names](#version-names) |
+| `author`  | No       | Who did this version                                   |
+| `time`    | No       | Release datetime in ISO 8601 format (UTC timezone)     |
 
 Child elements:
 
@@ -105,12 +105,12 @@ This element represent a single file in a version.
 The content of this node must be the download URL.
 Use a version-specific URL and keep previous version available when possible.
 
-| Argument   | Required | Description                                                                                           |
-| ---------- | -------- | ----------------------------------------------------------------------------------------------------- |
-| `file`     | No       | File name/path (relative to the category name). Defaults to the package name.                       |
-| `platform` | No       | Possible values are `all` (default), `windows`, `win32`, `win64`, `darwin`, `darwin32` and `darwin64` |
-| `type`     | No       | Overrides the [package type](#reapack-element)                                                        |
-| `main`     | No       | List of Action List sections separated by spaces. Only effective on scripts. Possible values are `main` and `midi_editor`. (For compatibility with v1.0, a special value `true` is also supported. This uses the category name to determine the section.) |
+| Attribute   | Required | Description                                                                                           |
+| ----------- | -------- | ----------------------------------------------------------------------------------------------------- |
+| `file`      | No       | File name/path (relative to the category name). Defaults to the package name.                       |
+| `platform`  | No       | Possible values are `all` (default), `windows`, `win32`, `win64`, `darwin`, `darwin32` and `darwin64` |
+| `type`      | No       | Overrides the [package type](#reapack-element)                                                        |
+| `main`      | No       | List of Action List sections separated by spaces. Only effective on scripts. Possible values are `main` and `midi_editor`. (For compatibility with v1.0, a special value `true` is also supported. This uses the category name to determine the section.) |
 
 ## `metadata` element
 
@@ -129,10 +129,10 @@ Description (documentation) of the repository or package in RTF format.
 
 If the `href` argument is present, the content of the element becomes the display name of the link.
 
-| Argument | Required | Description                                                                                            |
-| -------- | -------- | ------------------------------------------------------------------------------------------------------ |
-| `rel`    | No       | Possible values: `website`, `donation` and `screenshot` (added in v1.1). Default/fallback is `website` |
-| `href`   | No       | Must start with http:// or https://. If omitted, the content of the element becomes the URL.           |
+| Attribute | Required | Description                                                                                            |
+| --------- | -------- | ------------------------------------------------------------------------------------------------------ |
+| `rel`     | No       | Possible values: `website`, `donation` and `screenshot` (added in v1.1). Default/fallback is `website` |
+| `href`    | No       | Must start with http:// or https://. If omitted, the content of the element becomes the URL.           |
 
 ## Version Names
 
