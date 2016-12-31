@@ -87,7 +87,7 @@ Child elements:
 | Attribute | Required | Description                                            |
 | --------- | -------- | ------------------------------------------------------ |
 | `name`    | Yes      | Syntax is described in [Version Names](#version-names) |
-| `author`  | No       | Who did this version                                   |
+| `author`  | No       | Author(s) of the release (no specific format)          |
 | `time`    | No       | Release datetime in ISO 8601 format (UTC timezone)     |
 
 Child elements:
