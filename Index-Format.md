@@ -1,5 +1,5 @@
-A ReaPack repository consists of a XML document describing its current content.
-See also [reapack-index](https://github.com/cfillion/reapack-index/wiki), a tool for generating indexes from a git repository.
+A ReaPack repository consists of a XML document (referred to as the *repository index*) describing its current content.
+See also [reapack-index](https://github.com/cfillion/reapack-index/wiki), a tool for generating an index from a git repository.
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
