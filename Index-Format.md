@@ -141,7 +141,7 @@ If the `href` argument is present, the content of the element becomes the displa
 ReaPack treats versions names as segments of whole numbers and letters optionally separated
 by one or more non-alphanumeric character (such as dots). A valid version must start with a digit.
 Individual number segments must fit in an unsigned 16-bit integer (0 to 65535).
-A version is treated as a pre-release if it contains one or more letters. Versions are handled as if they end by an infinity of 0 segments (1 = 1.0 = 1.0.0 etc). Letter segments (pre-releases) are sorted lower than numbers segments (stable) at the same position.
+A version is treated as a pre-release if it contains one or more letters. Versions are handled as if they end by an infinity of 0 segments (1 = 1.0 = 1.0.0 etc).
 
 See also [this note](http://forum.cockos.com/showpost.php?p=1707548&postcount=484)
 about the handling of decimal versioning schemes in ReaPack.
