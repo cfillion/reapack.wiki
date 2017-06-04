@@ -7,12 +7,12 @@ It handles the download/installation and update of REAPER resources (ReaScripts,
 2. [Setting up](#setting-up)
 3. [Getting updates](#getting-updates)
 4. [Finding packages](#finding-packages)
-  1. [Actions](#actions)
-  2. [Filtering](#filtering)
+    1. [Actions](#actions)
+    2. [Filtering](#filtering)
 5. [Configuration](#configuration)
-  1. [Repository settings](#repository-settings)
-  2. [Global settings](#global-settings)
-  3. [Import a repository](#import-a-repository)
+    1. [Repository settings](#repository-settings)
+    2. [Global settings](#global-settings)
+    3. [Import a repository](#import-a-repository)
 
 ## Installation
 
