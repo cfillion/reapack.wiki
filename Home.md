@@ -16,7 +16,7 @@ It handles the download/installation and update of REAPER resources (ReaScripts,
 
 ## Installation
 
-Download the corresponding file for your platform matching REAPER's architecture from [ReaPack's website](https://reapack.com). Old versions are archived [here](https://github.com/cfillion/reapack/releases).
+Download the corresponding file for your platform matching REAPER's architecture (not to be confused with the architecture of your operating system) from [ReaPack's website](https://reapack.com). Old versions are archived [here](https://github.com/cfillion/reapack/releases).
 
 Follow these three steps to install ReaPack:
 
