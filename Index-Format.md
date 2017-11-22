@@ -41,7 +41,7 @@ This is the root element of any ReaPack index file.
 | Attribute  | Required | Description |
 | ---------- | -------- | ----------- |
 | `version`  | Yes      | Must be "1" |
-| `name`     | For import | Display name of the repository (4-24 [filename-friendly](https://en.wikipedia.org/wiki/Filename#Reserved%5Fcharacters%5Fand%5Fwords) characters) |
+| `name`     | For import | Display name of the repository (must contain [filename-friendly](https://en.wikipedia.org/wiki/Filename#Reserved%5Fcharacters%5Fand%5Fwords) characters only) |
 
 Child elements:
 
@@ -76,7 +76,7 @@ Packages meeting any of these conditions are silently discarded:
 | Attribute | Required | Description                                                                                         |
 | --------- | -------- | --------------------------------------------------------------------------------------------------- |
 | `name`    | Yes      | Default filename of the package                                                                        |
-| `type`    | Yes      | Possible values are `script`, `effect`, `extension`, `data`, `theme`, `langpack` and `webinterface` |
+| `type`    | Yes      | Possible values are `script`, `effect`, `extension`, `data`, `theme`, `langpack`, `webinterface`, `projectpl`, `tracktpl`, `midinotenames` and `autoitem` |
 | `desc`    | No       | (Added in v1.1) Display name of the package (the value of `name` is used if omitted)                |
 
 Child elements:
@@ -110,9 +110,9 @@ Use a version-specific URL and keep previous version available when possible.
 | Attribute   | Required | Description                                                                                           |
 | ----------- | -------- | ----------------------------------------------------------------------------------------------------- |
 | `file`      | No       | File name/path (relative to the category name). Defaults to the package name.                       |
-| `platform`  | No       | Possible values are `all` (default), `windows`, `win32`, `win64`, `darwin`, `darwin32` and `darwin64` |
+| `platform`  | No       | Possible values are `all` (default), `darwin`, `darwin32`, `darwin64`, `linux`, `linux32`, `linux64`, `windows`, `win32` and `win64` |
 | `type`      | No       | Overrides the [package type](#reapack-element)                                                        |
-| `main`      | No       | List of Action List sections separated by spaces. Only effective on script files. Possible values are `main` and `midi_editor`. (For compatibility with v1.0, a special value `true` is also supported. This uses the category name to determine the section.) |
+| `main`      | No       | List of Action List sections separated by spaces. Only effective on script files. Possible values are `main`, `midi_editor`, `midi_inlineeditor`, `midi_eventlisteditor` and `mediaexplorer`. (For compatibility with v1.0, a special value `true` is also supported. This uses the category name to determine the section.) |
 
 ## `metadata` element
 
