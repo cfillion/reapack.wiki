@@ -106,6 +106,7 @@ Sets the plain text changelog of the [`version`](#version-element) containing th
 This element represent a single file in a version.
 The content of this node must be the download URL.
 Use a version-specific URL and keep previous version available when possible.
+Files marked as `win64` are installed on `windows-arm64ec` if there are no files marked `windows-arm64ec` in the version.
 
 | Attribute   | Required | Description                                                                                           |
 | ----------- | -------- | ----------------------------------------------------------------------------------------------------- |
