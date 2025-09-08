@@ -76,7 +76,7 @@ Packages meeting any of these conditions are silently discarded:
 | Attribute | Required | Description                                                                                         |
 | --------- | -------- | --------------------------------------------------------------------------------------------------- |
 | `name`    | Yes      | Default filename of the package                                                                        |
-| `type`    | Yes      | Possible values are `script`, `effect`, `extension`, `data`, `theme`, `langpack`, `webinterface`, `projectpl`, `tracktpl`, `midinotenames` and `autoitem` |
+| `type`    | Yes      | Possible values are `script`, `effect`, `extension`, `data`, `theme`, `langpack`, `webinterface`, `projectpl` (v1.2+), `tracktpl` (v1.2+), `midinotenames` (v1.2+), `autoitem` (v1.2+), `keymap` (v1.2.6+) |
 | `desc`    | No       | (Added in v1.1) Display name of the package (the value of `name` is used if omitted)                |
 
 Child elements:
@@ -113,7 +113,7 @@ Files marked as `win64` are installed on `windows-arm64ec` if there are no files
 | `file`      | No       | File name/path (relative to the category name). Defaults to the package name.                       |
 | `platform`  | No       | Possible values are `all` (default), `darwin`, `darwin32`, `darwin64`, `darwin-arm64` (v1.2.3.1+), `linux`, `linux32`, `linux64`, `linux-armv7l` (v1.2.3+), `linux-aarch64` (v1.2.3+), `windows`, `win32`, `win64` and `windows-arm64ec` (v1.2.5+) |
 | `type`      | No       | Overrides the [package type](#reapack-element)                                                        |
-| `main`      | No       | List of Action List sections separated by spaces. Only effective on script files. Possible values are `main`, `midi_editor`, `midi_inlineeditor`, `midi_eventlisteditor` and `mediaexplorer`. (For compatibility with v1.0, a special value `true` is also supported. This uses the category name to determine the section.) |
+| `main`      | No       | List of Action List sections separated by spaces. Only effective on script files. Possible values are `main`, `midi_editor`, `midi_inlineeditor` (v1.2+), `midi_eventlisteditor` (v1.2+), `mediaexplorer` (v1.2+), `crossfade_editor` (v1.2.6+). (For compatibility with v1.0, a special value `true` is also supported. This uses the category name to determine the section.) |
 | `hash`      | No       | [Multihash](https://multiformats.io/multihash/) checksum of the file in hexadecimal form (added in v1.2.2). Supports SHA-256 (`1220` prefix).
 
 ## `metadata` element
